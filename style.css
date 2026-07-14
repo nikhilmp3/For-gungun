@@ -1,0 +1,1336 @@
+/*=========================================================
+        A LITTLE CORNER FOR GUNGUN 🌸
+        STYLE.CSS
+        PART 1
+=========================================================*/
+
+/*==================================
+            RESET
+===================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #ffe6ef,
+        #fff5f8,
+        #fde8f2
+    );
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    color:#444;
+
+    position:relative;
+
+}
+
+/*==================================
+        SELECTION COLOR
+===================================*/
+
+::selection{
+
+    background:#ff8fb5;
+    color:white;
+
+}
+
+/*==================================
+            PAGE
+===================================*/
+
+.page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+}
+
+/*==================================
+            HIDDEN
+===================================*/
+
+.hidden{
+
+    display:none !important;
+
+}
+
+/*==================================
+        HEADINGS
+===================================*/
+
+h1,
+h2,
+h3{
+
+    font-family:'Playfair Display',serif;
+
+    color:#ff4f87;
+
+}
+
+h1{
+
+    font-size:3rem;
+
+}
+
+h2{
+
+    font-size:2rem;
+
+}
+
+p{
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+    color:#555;
+
+}
+
+/*==================================
+        GLASS CARD
+===================================*/
+
+.glassCard{
+
+    width:100%;
+
+    max-width:850px;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.45);
+
+    border-radius:30px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.12);
+
+}
+
+/*==================================
+        BUTTONS
+===================================*/
+
+button{
+
+    cursor:pointer;
+
+    border:none;
+
+    outline:none;
+
+    font-family:'Poppins',sans-serif;
+
+    transition:.35s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+/*==================================
+        PRIMARY BUTTON
+===================================*/
+
+#welcomeBtn,
+#memoryBtn,
+#replayBtn,
+#enterKey,
+#card1Btn,
+#card2Btn,
+#card3Btn,
+#card4Btn,
+#card5Btn,
+#card6Btn{
+
+    background:#ff4f87;
+
+    color:white;
+
+    padding:14px 36px;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    margin-top:30px;
+
+    box-shadow:
+
+    0 10px 25px rgba(255,79,135,.35);
+
+}
+
+#welcomeBtn:hover,
+#memoryBtn:hover,
+#replayBtn:hover,
+#enterKey:hover,
+#card1Btn:hover,
+#card2Btn:hover,
+#card3Btn:hover,
+#card4Btn:hover,
+#card5Btn:hover,
+#card6Btn:hover{
+
+    background:#ff2d70;
+
+}
+
+/*==================================
+        MUSIC BUTTON
+===================================*/
+
+#musicBtn{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    background:white;
+
+    font-size:22px;
+
+    z-index:9999;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.15);
+
+}
+
+/*==================================
+        FLOATING PETALS
+===================================*/
+
+#petals{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:0;
+
+}
+
+/*==================================
+        CONFETTI
+===================================*/
+
+#confetti{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:1;
+
+}
+
+/*==================================
+        FOOTER
+===================================*/
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    color:#777;
+
+    font-size:.95rem;
+
+}
+/*=========================================================
+        STYLE.CSS
+        PART 2
+        LOADING + WELCOME
+=========================================================*/
+
+/*==================================
+        LOADING SCREEN
+===================================*/
+
+#loadingScreen{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #ffd9e8,
+        #fff6fa,
+        #ffeef5
+    );
+
+    z-index:99999;
+
+}
+
+/*==================================
+        LOADING BOX
+===================================*/
+
+.loadingBox{
+
+    text-align:center;
+
+    animation:fadeUp 1s ease;
+
+}
+
+.loadingBox h1{
+
+    font-size:3.2rem;
+
+    margin-bottom:10px;
+
+}
+
+.loadingBox h2{
+
+    font-size:1.8rem;
+
+    margin-bottom:30px;
+
+}
+
+.loadingBox p{
+
+    margin-top:25px;
+
+    color:#777;
+
+}
+
+/*==================================
+            LOADER
+===================================*/
+
+.loader{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:14px;
+
+}
+
+.loader span{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#ff4f87;
+
+    animation:loadingBounce 1.2s infinite;
+
+}
+
+.loader span:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+.loader span:nth-child(3){
+
+    animation-delay:.4s;
+
+}
+
+/*==================================
+        WELCOME PAGE
+===================================*/
+
+#welcomePage{
+
+    animation:fadeIn .8s ease;
+
+}
+
+#welcomePage h1{
+
+    margin-bottom:20px;
+
+}
+
+#welcomePage p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    margin-bottom:35px;
+
+}
+
+/*==================================
+        PHOTO SECTION
+===================================*/
+
+.welcomePhotos{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin:35px 0;
+
+}
+
+/*==================================
+        PHOTOS
+===================================*/
+
+.welcomePhotos img{
+
+    width:280px;
+
+    height:360px;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    border:6px solid white;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.18);
+
+    transition:.4s;
+
+}
+
+.welcomePhotos img:hover{
+
+    transform:
+
+    scale(1.05)
+
+    rotate(-2deg);
+
+}
+
+/*==================================
+        FLOAT ANIMATION
+===================================*/
+
+.welcomePhotos img:first-child{
+
+    animation:float1 5s ease-in-out infinite;
+
+}
+
+.welcomePhotos img:last-child{
+
+    animation:float2 5s ease-in-out infinite;
+
+}
+
+/*==================================
+        FADE ANIMATION
+===================================*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes loadingBounce{
+
+    0%,80%,100%{
+
+        transform:scale(.4);
+
+        opacity:.4;
+
+    }
+
+    40%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+@keyframes float1{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+@keyframes float2{
+
+    0%,100%{
+
+        transform:translateY(-10px);
+
+    }
+
+    50%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================
+        RESPONSIVE
+===================================*/
+
+@media(max-width:768px){
+
+.loadingBox h1{
+
+    font-size:2.4rem;
+
+}
+
+.loadingBox h2{
+
+    font-size:1.4rem;
+
+}
+
+.welcomePhotos{
+
+    gap:20px;
+
+}
+
+.welcomePhotos img{
+
+    width:220px;
+
+    height:290px;
+
+}
+
+.glassCard{
+
+    padding:35px 25px;
+
+}
+
+}
+/*=========================================================
+        STYLE.CSS
+        PART 3
+        PASSWORD + MESSAGE CARDS
+=========================================================*/
+
+/*==================================
+        PASSWORD PAGE
+===================================*/
+
+.passwordCard{
+
+    max-width:500px;
+
+}
+
+/*==================================
+        PASSWORD TITLE
+===================================*/
+
+.passwordCard h2{
+
+    margin-bottom:15px;
+
+}
+
+.passwordCard p{
+
+    margin-bottom:20px;
+
+}
+
+/*==================================
+        PASSWORD DOTS
+===================================*/
+
+#passwordDots{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:14px;
+
+    margin:25px 0;
+
+}
+
+.dot{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:#ffd2df;
+
+    transition:.3s;
+
+}
+
+.dot.active{
+
+    background:#ff4f87;
+
+    transform:scale(1.15);
+
+}
+
+/*==================================
+        PASSWORD INPUT
+===================================*/
+
+#passwordInput{
+
+    position:absolute;
+
+    opacity:0;
+
+    pointer-events:none;
+
+}
+
+/*==================================
+            KEYPAD
+===================================*/
+
+.keypad{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,80px);
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.keypad button{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:20px;
+
+    background:white;
+
+    color:#ff4f87;
+
+    font-size:1.4rem;
+
+    font-weight:600;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+.keypad button:hover{
+
+    background:#ff4f87;
+
+    color:white;
+
+}
+
+/*==================================
+        PASSWORD MESSAGE
+===================================*/
+
+#passwordMessage{
+
+    margin-top:25px;
+
+    font-weight:600;
+
+    min-height:25px;
+
+    color:#ff4f87;
+
+}
+
+/*==================================
+        MESSAGE CARDS
+===================================*/
+
+.messageCard{
+
+    max-width:760px;
+
+    animation:cardFade .8s ease;
+
+}
+
+.messageCard h2{
+
+    margin-bottom:25px;
+
+}
+
+.messageCard p{
+
+    font-size:1.15rem;
+
+    line-height:2;
+
+    max-width:620px;
+
+    margin:auto;
+
+}
+
+/*==================================
+        CARD BUTTONS
+===================================*/
+
+.messageCard button{
+
+    margin-top:40px;
+
+}
+
+/*==================================
+        CARD ANIMATION
+===================================*/
+
+@keyframes cardFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==================================
+        SHAKE ANIMATION
+===================================*/
+
+@keyframes shake{
+
+    0%{
+
+        transform:translateX(0);
+
+    }
+
+    20%{
+
+        transform:translateX(-8px);
+
+    }
+
+    40%{
+
+        transform:translateX(8px);
+
+    }
+
+    60%{
+
+        transform:translateX(-6px);
+
+    }
+
+    80%{
+
+        transform:translateX(6px);
+
+    }
+
+    100%{
+
+        transform:translateX(0);
+
+    }
+
+}
+
+.passwordError{
+
+    animation:shake .4s;
+
+}
+
+/*==================================
+        MOBILE
+===================================*/
+
+@media(max-width:768px){
+
+.keypad{
+
+    grid-template-columns:repeat(3,70px);
+
+    gap:12px;
+
+}
+
+.keypad button{
+
+    width:70px;
+
+    height:70px;
+
+    font-size:1.2rem;
+
+}
+
+.messageCard{
+
+    padding:35px 25px;
+
+}
+
+.messageCard h2{
+
+    font-size:1.8rem;
+
+}
+
+.messageCard p{
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+}
+
+}
+/*=========================================================
+        STYLE.CSS
+        PART 4
+        MEMORY + ENDING + EFFECTS
+=========================================================*/
+
+/*==================================
+        MEMORY PAGE
+===================================*/
+
+.memoryContainer{
+
+    width:100%;
+    max-width:1100px;
+
+    text-align:center;
+
+}
+
+.memoryContainer h2{
+
+    margin-bottom:15px;
+
+}
+
+.memoryContainer p{
+
+    margin-bottom:35px;
+
+}
+
+/*==================================
+            SLIDER
+===================================*/
+
+.slider{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:35px;
+
+}
+
+/*==================================
+            SLIDE
+===================================*/
+
+.slide{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+/*==================================
+        MEMORY IMAGE
+===================================*/
+
+#memoryImage{
+
+    width:500px;
+
+    max-width:100%;
+
+    height:650px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    border:8px solid white;
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.18);
+
+    transition:
+
+    transform .45s,
+    opacity .45s;
+
+}
+
+#memoryImage:hover{
+
+    transform:scale(1.02);
+
+}
+
+/*==================================
+        MEMORY CAPTION
+===================================*/
+
+#memoryCaption{
+
+    margin-top:25px;
+
+    font-size:1.1rem;
+
+    font-weight:500;
+
+}
+
+/*==================================
+        COUNTER
+===================================*/
+
+#memoryCounter{
+
+    margin-top:18px;
+
+    color:#ff4f87;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+}
+
+/*==================================
+        PREV / NEXT
+===================================*/
+
+#prevBtn,
+#nextBtn{
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:white;
+
+    color:#ff4f87;
+
+    font-size:30px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.12);
+
+}
+
+#prevBtn:hover,
+#nextBtn:hover{
+
+    background:#ff4f87;
+
+    color:white;
+
+}
+
+/*==================================
+        ENDING PAGE
+===================================*/
+
+.endingCard{
+
+    max-width:750px;
+
+}
+
+.endingCard h1{
+
+    margin-bottom:20px;
+
+}
+
+.endingCard h2{
+
+    margin-top:30px;
+
+}
+
+.endingCard p{
+
+    margin-top:18px;
+
+    line-height:2;
+
+}
+
+/*==================================
+        PETALS
+===================================*/
+
+.petal{
+
+    position:fixed;
+
+    top:-40px;
+
+    pointer-events:none;
+
+    user-select:none;
+
+    z-index:999;
+
+    animation:petalFall linear forwards;
+
+}
+
+@keyframes petalFall{
+
+    from{
+
+        transform:
+
+        translateY(-50px)
+
+        rotate(0deg);
+
+    }
+
+    to{
+
+        transform:
+
+        translateY(110vh)
+
+        rotate(720deg);
+
+    }
+
+}
+
+/*==================================
+        FADE EFFECTS
+===================================*/
+
+.fadeIn{
+
+    animation:fadePage .6s ease;
+
+}
+
+.fadeOut{
+
+    animation:fadeDisappear .45s ease forwards;
+
+}
+
+@keyframes fadePage{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fadeDisappear{
+
+    to{
+
+        opacity:0;
+
+        transform:translateY(-20px);
+
+    }
+
+}
+
+/*==================================
+        SCROLLBAR
+===================================*/
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#fff3f7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ff8db7;
+
+    border-radius:20px;
+
+}
+
+/*==================================
+        MOBILE
+===================================*/
+
+@media(max-width:900px){
+
+.slider{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+#memoryImage{
+
+    width:320px;
+
+    height:430px;
+
+}
+
+#prevBtn,
+#nextBtn{
+
+    width:55px;
+
+    height:55px;
+
+    font-size:24px;
+
+}
+
+.memoryContainer h2{
+
+    font-size:2rem;
+
+}
+
+}
+
+@media(max-width:500px){
+
+h1{
+
+    font-size:2.2rem;
+
+}
+
+h2{
+
+    font-size:1.7rem;
+
+}
+
+p{
+
+    font-size:.95rem;
+
+}
+
+.glassCard{
+
+    padding:30px 20px;
+
+}
+
+#memoryImage{
+
+    width:280px;
+
+    height:370px;
+
+}
+
+}

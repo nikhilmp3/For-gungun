@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Corner For Gungun 🌸</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==================================
+        FLOATING PETALS
+===================================-->
+
+<div id="petals"></div>
+
+<!--==================================
+        CONFETTI CANVAS
+===================================-->
+
+<canvas id="confetti"></canvas>
+
+<!--==================================
+        BACKGROUND MUSIC
+===================================-->
+
+<audio id="bgMusic" loop>
+
+    <source src="music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!--==================================
+        MUSIC BUTTON
+===================================-->
+
+<button id="musicBtn">
+
+    🔊
+
+</button>
+
+<!--==================================
+        LOADING SCREEN
+===================================-->
+
+<section id="loadingScreen">
+
+    <div class="loadingBox">
+
+        <h1>
+
+            A Little Corner
+
+        </h1>
+
+        <h2>
+
+            For Gungun 🌸
+
+        </h2>
+
+        <div class="loader">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </div>
+
+        <p>
+
+            Preparing something special...
+
+        </p>
+
+    </div>
+
+</section>
+
+<!--==================================
+        WELCOME PAGE
+===================================-->
+
+<section id="welcomePage"
+         class="page hidden">
+
+    <div class="glassCard">
+
+        <h1>
+
+            Hey Gungun ❤️
+
+        </h1>
+
+        <p>
+
+            Before you continue...
+            I just wanted to say that
+            this little website was made
+            especially for you.
+
+        </p>
+
+        <div class="welcomePhotos">
+
+            <img src="photo1.jpg"
+                 alt="Photo 1">
+
+            <img src="photo2.jpg"
+                 alt="Photo 2">
+
+        </div>
+
+        <button id="welcomeBtn">
+
+            Continue 🌸
+
+        </button>
+
+    </div>
+
+</section>
+<!--==================================
+        PASSWORD PAGE
+===================================-->
+
+<section id="passwordPage"
+         class="page hidden">
+
+    <div class="glassCard passwordCard">
+
+        <h2>
+
+            One Small Password ❤️
+
+        </h2>
+
+        <p>
+
+            Only one person knows this password.
+
+        </p>
+
+        <div id="passwordDots">
+
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+        </div>
+
+        <input
+            type="password"
+            id="passwordInput"
+            maxlength="3"
+            readonly>
+
+        <div class="keypad">
+
+            <button class="key">1</button>
+            <button class="key">2</button>
+            <button class="key">3</button>
+
+            <button class="key">4</button>
+            <button class="key">5</button>
+            <button class="key">6</button>
+
+            <button class="key">7</button>
+            <button class="key">8</button>
+            <button class="key">9</button>
+
+            <button id="clearKey">⌫</button>
+
+            <button class="key">0</button>
+
+            <button id="enterKey">❤</button>
+
+        </div>
+
+        <p id="passwordMessage"></p>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MESSAGE CARD 1
+===================================-->
+
+<section id="card1"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            Hey Gungun 🌸
+
+        </h2>
+
+        <p>
+
+            I made this little corner just for you.
+            Nothing grand...
+            just something from my heart,
+            because you're really special to me.
+
+        </p>
+
+        <button id="card1Btn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MESSAGE CARD 2
+===================================-->
+
+<section id="card2"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            Two Wonderful Years ✨
+
+        </h2>
+
+        <p>
+
+            It's been almost two years since
+            we became friends,
+            and honestly,
+            I'm really thankful that we did.
+
+        </p>
+
+        <button id="card2Btn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MESSAGE CARD 3
+===================================-->
+
+<section id="card3"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            Something I Never Said 🌸
+
+        </h2>
+
+        <p>
+
+            Earlier,
+            I used to talk very little to you.
+            Not because I didn't want to...
+            but because I was genuinely shy.
+
+        </p>
+
+        <button id="card3Btn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+<!--==================================
+        MESSAGE CARD 4
+===================================-->
+
+<section id="card4"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            A Special Friend ❤️
+
+        </h2>
+
+        <p>
+
+            Slowly, you became someone
+            with whom I never hesitate
+            to share my thoughts,
+            my happiness,
+            and even the secrets
+            I never told anyone.
+
+        </p>
+
+        <button id="card4Btn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MESSAGE CARD 5
+===================================-->
+
+<section id="card5"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            Thank You 🌸
+
+        </h2>
+
+        <p>
+
+            Thank you for every laugh,
+            every conversation,
+            every memory,
+            and for always being
+            such an amazing friend.
+
+            I'm really grateful
+            to have you in my life. 💖
+
+        </p>
+
+        <button id="card5Btn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MESSAGE CARD 6
+===================================-->
+
+<section id="card6"
+         class="page hidden">
+
+    <div class="glassCard messageCard">
+
+        <h2>
+
+            One Last Thing... ✨
+
+        </h2>
+
+        <p>
+
+            I hope this little surprise
+            makes you smile.
+
+            Now let's look back
+            at some beautiful memories
+            we've shared together. 📸
+
+        </p>
+
+        <button id="memoryBtn">
+
+            Open Our Memories 📸
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        MEMORY SLIDER
+===================================-->
+
+<section id="memoryPage"
+         class="page hidden">
+
+    <div class="memoryContainer">
+
+        <h2>
+
+            Our Beautiful Memories ❤️
+
+        </h2>
+
+        <p>
+
+            Every picture tells a story...
+
+        </p>
+
+        <div class="slider">
+
+            <button id="prevBtn">
+
+                ❮
+
+            </button>
+
+            <div class="slide">
+
+                <img
+                    id="memoryImage"
+                    src="photo1.jpg"
+                    alt="Memory">
+
+                <p id="memoryCaption">
+
+                    Every friendship has
+                    a beautiful beginning. ❤️
+
+                </p>
+
+                <div id="memoryCounter">
+
+                    1 / 16
+
+                </div>
+
+            </div>
+
+            <button id="nextBtn">
+
+                ❯
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!--==================================
+        ENDING PAGE
+===================================-->
+
+<section id="endingPage"
+         class="page hidden">
+
+    <div class="glassCard endingCard">
+
+        <h1>
+
+            Thank You ❤️
+
+        </h1>
+
+        <p>
+
+            If you've reached here...
+
+            then thank you for taking the time
+            to watch this little surprise.
+
+        </p>
+
+        <p>
+
+            No matter what happens in life,
+
+            I will always be grateful that
+            we became friends.
+
+        </p>
+
+        <h2>
+
+            Keep Smiling 🌸
+
+        </h2>
+
+        <button id="replayBtn">
+
+            Watch Again ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!--==================================
+        FOOTER
+===================================-->
+
+<footer id="footer">
+
+    <p>
+
+        Made with ❤️ especially for Gungun
+
+    </p>
+
+</footer>
+
+<!--==================================
+        JAVASCRIPT
+===================================-->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
